@@ -1,0 +1,13 @@
+/* src/styles/components/_footer.css */
+footer {
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%) !important;
+}
+
+footer a {
+  transition: all 0.3s ease;
+}
+
+footer a:hover {
+  color: var(--primary-color) !important;
+  transform: scale(1.2);
+}

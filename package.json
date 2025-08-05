@@ -1,0 +1,15 @@
+{
+  "name": "pagina-iglesia",
+  "version": "1.0.0",
+  "description": "Servidor para la página de la Iglesia Mayorazgo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,7 @@
+/* src/styles/base/_variables.css */
+:root {
+  --primary-color: #ffc107; /* Dorado */
+  --secondary-color: #000000; /* Negro */
+  --accent-color: #ffffff; /* Blanco */
+  --gold-gradient: linear-gradient(135deg, #ffd700 0%, #ffb300 100%);
+}

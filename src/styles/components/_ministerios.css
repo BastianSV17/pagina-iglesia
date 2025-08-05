@@ -1,0 +1,30 @@
+/* src/styles/components/_ministerios.css */
+#ministerios .card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: visible;
+}
+
+#ministerios .card:hover {
+  transform: translateY(-5px) !important;
+  box-shadow: 0 10px 30px rgba(255, 193, 7, 0.4) !important;
+}
+
+#ministerios .card::after {
+  content: "Clic para más información";
+  position: absolute;
+  bottom: 10px;
+  right: 15px;
+  background: var(--primary-color);
+  color: #000;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 0.7rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+#ministerios .card:hover::after {
+  opacity: 0.8;
+}

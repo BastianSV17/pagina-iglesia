@@ -1,0 +1,38 @@
+/* src/styles/components/_buttons.css */
+.btn-warning {
+  background: var(--gold-gradient);
+  border: none;
+  color: #000;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 193, 7, 0.3);
+}
+
+.btn-warning:hover {
+  background: linear-gradient(135deg, #ffb300 0%, #ff8f00 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(255, 193, 7, 0.5);
+  color: #000;
+}
+
+.btn-outline-warning {
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+  border-width: 2px;
+}
+
+.btn-outline-warning:hover {
+  background: var(--gold-gradient);
+  border-color: var(--primary-color);
+  color: #000;
+}
+
+.btn-success {
+  background-color: #25d366;
+  border-color: #25d366;
+}
+
+.btn-success:hover {
+  background-color: #128c7e;
+  border-color: #128c7e;
+}

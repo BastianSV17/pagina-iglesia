@@ -1,0 +1,13 @@
+/* src/styles/components/_modals.css */
+.modal-header.bg-warning {
+  background: var(--gold-gradient) !important;
+}
+
+.modal-body img {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.modal-body .list-unstyled li {
+  margin-bottom: 0.5rem;
+  padding: 0.25rem 0;
+}
