@@ -1,7 +1,40 @@
 /* src/styles/base/_variables.css */
 :root {
-  --primary-color: #ffc107; /* Dorado */
-  --secondary-color: #000000; /* Negro */
-  --accent-color: #ffffff; /* Blanco */
-  --gold-gradient: linear-gradient(135deg, #ffd700 0%, #ffb300 100%);
+  /* Colores principales más formales */
+  --primary-color: #2c3e50;        /* Azul marino oscuro */
+  --secondary-color: #34495e;      /* Gris azulado */
+  --accent-color: #c0965a;         /* Dorado apagado */
+  --accent-hover: #a67e47;         /* Dorado más oscuro */
+
+  /* Colores de texto */
+  --text-primary: #ce9534;
+  --text-secondary: #5d6d7e;
+  --text-secondary-white: #ffffff;
+  --text-light: #ffffff;
+  --text-muted: #7f8c8d;
+
+  /* Colores de fondo */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f9fa;
+  --bg-dark: #000000;
+  --bg-light: #ecf0f1;
+
+  /* Sombras suaves */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.10);
+  --shadow-lg: 0 8px 15px rgba(0, 0, 0, 0.12);
+
+  /* Tipografía */
+  --font-primary: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --font-size-base: 16px;
+  --line-height-base: 1.6;
+
+  /* Espaciado */
+  --border-radius: 6px;
+  --border-radius-sm: 4px;
+  --border-radius-lg: 8px;
+
+  /* Transiciones */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
 }

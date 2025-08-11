@@ -1,13 +1,45 @@
 /* src/styles/components/_modals.css */
-.modal-header.bg-warning {
-  background: var(--gold-gradient) !important;
+.modal-content {
+  border: none;
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-lg);
 }
 
-.modal-body img {
-  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+.modal-header {
+  background-color: var(--accent-color) !important;
+  border-radius: var(--border-radius-lg) var(--border-radius-lg) 0 0;
+  padding: 1.2rem 1.5rem;
 }
 
-.modal-body .list-unstyled li {
-  margin-bottom: 0.5rem;
-  padding: 0.25rem 0;
+.modal-header .modal-title {
+  color: white !important;
+  font-weight: 600;
+}
+
+.modal-header .btn-close {
+  filter: invert(1);
+}
+
+.modal-body {
+  padding: 1.5rem;
+}
+
+.modal-footer {
+  border-top: 1px solid #e9ecef;
+  padding: 1rem 1.5rem;
+}
+
+.modal h6.text-warning {
+  color: var(--accent-color) !important;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+.modal .list-unstyled li {
+  padding: 0.3rem 0;
+  color: var(--text-secondary);
+}
+
+.modal .fa-check {
+  color: var(--accent-color);
 }

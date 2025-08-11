@@ -1,32 +1,65 @@
 /* src/styles/components/_cards.css */
 .card {
-  border: 2px solid transparent;
-  transition: all 0.4s ease;
-  background: linear-gradient(white, white) padding-box,
-  var(--gold-gradient) border-box;
-  animation: fadeInUp 0.8s ease forwards;
+  border: 1px solid #e9ecef;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-normal);
+  overflow: hidden;
 }
 
 .card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 15px 35px rgba(255, 193, 7, 0.3) !important;
-  border-color: var(--primary-color);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
 }
 
 .card-img-top {
-  height: 250px;
+  height: 200px;
   object-fit: cover;
-  transition: transform 0.4s ease;
-  background: linear-gradient(90deg, #f0f0f0 25%, rgba(255, 193, 7, 0.1) 50%, #f0f0f0 75%);
-  background-size: 200% 100%;
-  animation: goldLoading 2s infinite;
+  transition: var(--transition-normal);
 }
 
 .card:hover .card-img-top {
-  transform: scale(1.08);
+  transform: scale(1.02);
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.8rem;
+}
+
+.card-text {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
 }
 
 .border-warning {
-  border-color: var(--primary-color) !important;
-  border-width: 3px !important;
+  border-color: var(--accent-color) !important;
+  border-width: 2px !important;
+}
+
+/* Tarjetas de servicios especiales */
+.card.shadow-sm {
+  box-shadow: var(--shadow-sm);
+}
+
+.card h-100 {
+  height: 100%;
+}
+
+/* Iconos en tarjetas */
+.card .fa-3x {
+  color: var(--accent-color);
+  margin-bottom: 1rem;
+}
+
+.card h6.text-warning {
+  color: var(--accent-color) !important;
+  font-weight: 600;
 }

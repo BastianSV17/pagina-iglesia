@@ -6,7 +6,7 @@
 	<title>Iglesia Mayorazgo - Comunidad de Fe</title>
 	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-	<link rel="stylesheet" href="styles/styles.css">
+	<link rel="stylesheet" href="src/styles/styles.css">
 </head>
 <body>
 
@@ -24,18 +24,8 @@
 				<li class="nav-item">
 					<a class="nav-link" href="#inicio">Inicio</a>
 				</li>
-				<li class="nav-item dropdown">
-					<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
-						Ministerios
-					</a>
-					<ul class="dropdown-menu">
-						<li><a class="dropdown-item" href="#alabanza">Alabanza y Adoración</a></li>
-						<li><a class="dropdown-item" href="#jovenes">Jóvenes</a></li>
-						<li><a class="dropdown-item" href="#ninos">Niños</a></li>
-						<li><a class="dropdown-item" href="#damas">Damas</a></li>
-						<li><hr class="dropdown-divider"></li>
-						<li><a class="dropdown-item" href="#evangelismo">Evangelismo</a></li>
-					</ul>
+				<li class="nav-item">
+					<a class="nav-link" href="#ministerios">Ministerios</a>
 				</li>
 				<li class="nav-item">
 					<a class="nav-link" href="#servicios">Servicios</a>
@@ -64,7 +54,7 @@
 			<!-- Items existentes -->
 			<div class="carousel-item active">
 				<div class="hero-slide d-flex align-items-center justify-content-center text-white text-center"
-				     style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/img_2.png')
+				     style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('src/img/img_2.png')
 				     center/cover;">
 					<div class="container">
 						<h1 class="display-3 fw-bold mb-4">Bienvenidos a Iglesia Mayorazgo</h1>
@@ -75,7 +65,7 @@
 			</div>
 			<div class="carousel-item">
 				<div class="hero-slide d-flex align-items-center justify-content-center text-white text-center"
-				     style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/img.png') center/cover;">
+				     style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('src/img/img.png') center/cover;">
 					<div class="container">
 						<h1 class="display-3 fw-bold mb-4">Adoración y Alabanza</h1>
 						<p class="lead mb-4">Experimenta la presencia de Dios en cada servicio</p>
@@ -84,7 +74,7 @@
 				</div>
 			</div>
 			<div class="carousel-item">
-				<div class="hero-slide d-flex align-items-center justify-content-center text-white text-center" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/img_6.png') center/cover;">
+				<div class="hero-slide d-flex align-items-center justify-content-center text-white text-center" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('src/img/img_6.png') center/cover;">
 					<div class="container">
 						<h1 class="display-3 fw-bold mb-4">Comunidad Unida</h1>
 						<p class="lead mb-4">Juntos crecemos en fe y servicio</p>
@@ -96,18 +86,19 @@
 			<!-- Nuevo item para transmisiones -->
 			<div class="carousel-item">
 				<div class="hero-slide d-flex align-items-center justify-content-center text-white"
-				     style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=1200') center/cover;">
+				     style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('src/img/img_13.png')
+				     center/cover;">
 					<div class="container">
 						<div class="row align-items-center">
 							<div class="col-md-6 text-center text-md-start">
 								<h1 class="display-3 fw-bold mb-4">Nuestro Último Servicio Transmitido</h1>
 								<p class="lead mb-4">Servicio Dominical - 10:30 AM</p>
-								<p class="mb-4">"La Palabra de Dios transformando vidas"</p>
+								<p class="sub mb-4">"La Palabra de Dios transformando vidas"</p>
 								<div class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-md-start">
 									<a href="https://www.youtube.com/watch?v=kNcJ3veoVRU" class="btn btn-warning btn-lg" target="_blank">
 										<i class="fab fa-youtube me-2"></i>Ver en YouTube
 									</a>
-									<a href="https://www.facebook.com/your-page" class="btn btn-outline-warning btn-lg" target="_blank">
+									<a href="https://www.facebook.com/IglesiaMayorazgoUCE" class="btn btn-outline-warning btn-lg" target="_blank">
 										<i class="fab fa-facebook me-2"></i>Síguenos
 									</a>
 								</div>
@@ -184,7 +175,7 @@
 		<div class="row g-4">
 			<div class="col-md-6 col-lg-4">
 				<div class="card h-100 shadow-sm">
-					<img src="img/img_9.png" class="card-img-top" alt="Deportes">
+					<img src="src/img/img_9.png" class="card-img-top" alt="Deportes">
 					<div class="card-body text-center">
 						<h6 class="card-title">Deportes</h6>
 						<p class="text-warning mb-2"><strong>Lunes 7:00 PM</strong></p>
@@ -285,7 +276,7 @@
 		<div class="row g-4">
 			<div class="col-md-6 col-lg-4">
 				<div class="card h-100 shadow-sm">
-					<img src="img/img_11.png" class="card-img-top" alt="Ministerio de Alabanza">
+					<img src="src/img/img_11.png" class="card-img-top" alt="Ministerio de Alabanza">
 					<div class="card-body text-center">
 						<h5 class="card-title">Alabanza</h5>
 						<p class="card-text">Ministerio de música y adoración que lidera la alabanza en todos nuestros servicios.</p>
@@ -449,11 +440,10 @@
 				</h3>
 				<p>Una comunidad de fe comprometida con el Reino de Dios y el servicio a nuestra ciudad.</p>
 				<div class="d-flex gap-3">
-					<a href="#" class="text-white fs-4"><i class="fab fa-facebook"></i></a>
-					<a href="#" class="text-white fs-4"><i class="fab fa-instagram"></i></a>
-					<a href="#" class="text-white fs-4"><i class="fab fa-youtube"></i></a>
-					<a href="#" class="text-white fs-4"><i class="fab fa-whatsapp"></i></a>
-				</div>
+					<a href="https://www.facebook.com/IglesiaMayorazgoUCE" class="text-white fs-4"><i class="fab fa-facebook"></i></a>
+					<a href="https://www.instagram.com/iglesiamayorazgo/" class="text-white fs-4"><i class="fab fa-instagram"></i></a>
+					<a href="https://www.youtube.com/@iglesiamayorazgouce9420" class="text-white fs-4"><i class="fab fa-youtube"></i></a>
+					<a href="https://wa.me/59177950073?text=Hola,%20me%20gustaría%20conocer%20más%20sobre%20la%20Iglesia%20Mayorazgo" class="text-white fs-4" target="_blank"><i class="fab fa-whatsapp"></i></a>				</div>
 			</div>
 			<div class="col-lg-4 mb-4">
 				<h5 class="text-warning mb-3">Contacto</h5>
@@ -467,7 +457,7 @@
 				<p><strong>Domingos:</strong> 9:30 AM (Quechua), 10:30 AM y 7:30 PM</p>
 				<p><strong>Lunes:</strong> 7:00 PM (Deportes)</p>
 				<p><strong>Martes:</strong> 7:00 PM (Oración)</p>
-				<p><strong>Jueves:</strong> 8:00 PM (Alabanza)</p>
+				<p><strong>Jueves:</strong> 8:00 PM (Ensayos alabanza)</p>
 				<p><strong>Viernes:</strong> 7:00 PM (Femenil)</p>
 				<p><strong>Sábados:</strong> 3:00-5:00 PM (OANSA), 7:00 PM (Jóvenes)</p>
 			</div>
@@ -481,6 +471,6 @@
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-<script src="scripts.js"></script>
+<script src="src/scripts.js"></script>
 </body>
 </html>
