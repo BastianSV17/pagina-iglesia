@@ -5,7 +5,7 @@ const app = express();
 const port = process.env.PORT || 3000;
 
 // Define la ruta al directorio que contiene tus archivos estáticos (HTML, CSS, JS, imágenes)
-const staticFilesPath = path.join(__dirname, 'src');
+const staticFilesPath = path.join(__dirname, './');
 
 // Sirve los archivos estáticos desde la carpeta 'src'
 app.use(express.static(staticFilesPath));

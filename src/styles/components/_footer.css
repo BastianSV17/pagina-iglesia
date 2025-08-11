@@ -1,13 +1,51 @@
 /* src/styles/components/_footer.css */
 footer {
-  background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%) !important;
+  background-color: var(--bg-dark) !important;
+  color: var(--text-light);
+  border-top: 3px solid var(--accent-color);
+}
+
+footer h3, footer h5 {
+  color: var(--text-light);
+  font-weight: 600;
+}
+
+footer .text-warning {
+  color: var(--accent-color) !important;
+  font-weight: 600;
+}
+
+footer p {
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 0.8rem;
 }
 
 footer a {
-  transition: all 0.3s ease;
+  color: rgba(255, 255, 255, 0.8);
+  transition: var(--transition-fast);
 }
 
 footer a:hover {
-  color: var(--primary-color) !important;
-  transform: scale(1.2);
+  color: var(--accent-color);
+}
+
+footer .fa-cross {
+  color: var(--accent-color);
+}
+
+footer hr {
+  border-color: rgba(255, 255, 255, 0.2);
+  margin: 2rem 0;
+}
+
+footer .fs-4 {
+  font-size: 1.5rem !important;
+}
+
+footer .d-flex.gap-3 a {
+  transition: var(--transition-fast);
+}
+
+footer .d-flex.gap-3 a:hover {
+  transform: scale(1.1);
 }

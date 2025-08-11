@@ -8,6 +8,16 @@
   transition: transform 1s ease-in-out;
 }
 
+.carousel-item .lead {
+  color: var(--text-secondary-white) !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  font-weight: 400;
+}
+
+.carousel-item .sub.mb-4 {
+  color: var(--text-secondary-white) !important;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
 .carousel-caption h1 {
   text-shadow: 3px 3px 6px rgba(0,0,0,0.7);
 }
@@ -143,4 +153,83 @@
 
 .hero-slide {
   min-height: calc(100vh - 76px);
+}
+
+/* Solución para superposición de controles del carrusel */
+@media (min-width: 768px) {
+  .carousel-control-prev,
+  .carousel-control-next {
+    /* Reducimos el ancho del 15% por defecto a 5% en pantallas grandes para no cubrir el contenido */
+    width: 5%;
+  }
+}
+
+/* src/styles/components/_carousel.css */
+
+/* Efectos responsive mejorados para la transmisión */
+@media (max-width: 768px) {
+  .video-container {
+    margin-top: 2rem;
+    max-width: 100%;
+    /* Asegurar que el video no se salga de los límites */
+    width: 100%;
+  }
+
+  .carousel-item .text-md-start {
+    text-align: center !important;
+  }
+
+  .carousel-item .justify-content-md-start {
+    justify-content: center !important;
+  }
+
+  /* Ajustar el contenedor principal en móviles */
+  .carousel-item .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  /* Asegurar que la columna del video no se desborde */
+  .carousel-item .col-md-6 {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .video-container {
+    margin-top: 1.5rem;
+    /* Reducir aún más el margen lateral en pantallas muy pequeñas */
+    margin-left: 10px;
+    margin-right: 10px;
+    width: calc(100% - 20px);
+    max-width: calc(100% - 20px);
+  }
+
+  /* Ajustar el padding del contenedor principal */
+  .carousel-item .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  /* Reducir el border del video container en móviles */
+  .video-container {
+    border-width: 2px;
+  }
+}
+
+/* Asegurar que el iframe siempre mantenga las proporciones */
+.video-container iframe {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100%;
+  border: none;
+  border-radius: 7px;
+}
+
+/* Mejorar el ratio container */
+.video-container .ratio {
+  background: #000;
+  border-radius: 10px;
+  overflow: hidden;
 }
